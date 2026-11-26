@@ -1,3 +1,13 @@
 {
-  "response": []
+  "response": [
+    {
+      "datetime": 1795729248,
+      "filename": "lineage-22.2-20261126-UNOFFICIAL-universal7880.zip",
+      "id": "27f8f0a57d90912c6a5a7d97d53099f2fa7ab859d47f05c649ed2e825c337283",
+      "romtype": "UNOFFICIAL",
+      "size": 932843667,
+      "url": "https://github.com/universal7880/lineage_release/releases/download/22.2-20261126/lineage-22.2-20261126-UNOFFICIAL-universal7880.zip",
+      "version": "22.2"
+    }
+  ]
 }
