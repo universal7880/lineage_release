@@ -1,0 +1,17 @@
+[
+  {
+    "datetime": 1797120493,
+    "files": [
+      {
+        "filename": "lineage-23.2-20261213-UNOFFICIAL-universal7880.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 36,
+        "sha256": "f39865dc31bedc6acd8fb9dc1b3ef633b662ec48f7269bc7948109350250f409",
+        "size": 992729610,
+        "url": "https://github.com/universal7880/lineage_release/releases/download/23.2-20261213/lineage-23.2-20261213-UNOFFICIAL-universal7880.zip"
+      }
+    ],
+    "type": "UNOFFICIAL",
+    "version": "23.2"
+  }
+]
